@@ -1,16 +1,24 @@
-## Hi there 👋
+# Hi, I'm SevilleFox 🚀
 
-<!--
-**SevilleFox/SevilleFox** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Game developer who loves woodworking
 
-Here are some ideas to get you started:
+### Spoken languages
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Conversational Malay
+
+### About me
+
+- ⚡ Big on traveling
+- 🌱 Learning Ukrainian and Vietnamese
+- 💬 Ask me about type systems
+- 🔭 Currently building an open-source library
+
+### Interests
+
+- clean code
+- developer tooling
+- debugging
+
+### Tech I use
+
+- Python & Django, SQL, Python & Flask, JavaScript, JavaScript & React, Go & Docker
